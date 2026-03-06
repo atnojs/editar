@@ -53,7 +53,7 @@ if (!is_array($req)) {
 }
 
 // 3) Modelo y payload
-$model = (string)($req['model'] ?? 'gemini-3-pro-image-preview');
+$model = (string)($req['model'] ?? 'gemini-3.1-flash-image-preview');
 if ($model === '' || stripos($model, 'flah') !== false) {
     $model = 'gemini-3-pro-image-preview'; // corrige posible typo
 }
